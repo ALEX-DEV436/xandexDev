@@ -16,11 +16,13 @@
 
 ## 🎮 Sobre o projeto
 
-O xandexDev é um jogo digital educacional que transforma conceitos de programação, engenharia de software e desenvolvimento profissional em uma experiência interativa e lúdica.
+O xandexDev é um jogo digital educacional que representa, de forma interativa e lúdica, a jornada de formação e evolução profissional de um desenvolvedor, desde seus primeiros passos no ambiente acadêmico até o empreendedorismo.
 
-O projeto nasceu de uma implementação do clássico Sokoban e evoluiu para um universo próprio, no qual aprender, explorar, superar desafios e adquirir conhecimento fazem parte da experiência do jogador.
+O projeto explora diferentes áreas do conhecimento envolvidas no desenvolvimento de soluções digitais, integrando programação, engenharia de software, design, animação, produção sonora, game design e desenvolvimento web, sob uma perspectiva multidisciplinar.
 
-Mais do que apresentar um jogo, queremos compartilhar o conhecimento envolvido em sua construção.
+Nascido de uma implementação do clássico Sokoban, o xandexDev evoluiu para um universo próprio, no qual aprender, explorar, superar desafios, adquirir conhecimento e desenvolver competências fazem parte da experiência do jogador.
+
+Nossa proposta é transformar o processo de construção do jogo em um laboratório de aprendizagem, compartilhando conhecimentos, técnicas, ferramentas, decisões e experiências que envolvem as diferentes etapas do desenvolvimento de um jogo digital.
 
 ## 🎯 Propósito educacional
 
