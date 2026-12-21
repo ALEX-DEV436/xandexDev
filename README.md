@@ -32,7 +32,7 @@ Ao longo da jornada, o jogador é estimulado a adquirir conhecimentos, desenvolv
 
 O projeto possui ainda uma dimensão educacional voltada ao seu próprio processo de construção, utilizando o desenvolvimento do jogo como laboratório de aprendizagem e experimentação multidisciplinar.
 
-Este repositório foi criado para compartilhar:
+Este repositório foi criado para compartilhar:</br>
 
 Documentação e planejamento de projetos.
 Conceitos de programação aplicados na prática.
