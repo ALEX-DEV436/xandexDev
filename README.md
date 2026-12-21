@@ -72,13 +72,92 @@ Ao concluir sua jornada, o jogador terá vivenciado, de maneira lúdica e simbó
 
 ## 💻 Tecnologias utilizadas
 
-O xandexDev foi desenvolvido utilizando tecnologias fundamentais da web:
+O desenvolvimento do xandexDev envolveu a integração de diferentes tecnologias, ferramentas e conhecimentos, abrangendo programação, engenharia de software, design gráfico, animação, produção sonora, documentação e inteligência artificial generativa.
+
+### Desenvolvimento e programação
+
+O jogo foi desenvolvido utilizando tecnologias fundamentais da web, sem a utilização de uma engine de jogos convencional:
 
 - HTML5
 - CSS3
 - JavaScript
+- JSON
+- LocalStorage
 
-O projeto demonstra como essas tecnologias podem ser utilizadas na construção de um jogo digital com sistemas próprios de interação, animação, progressão, colisão, inteligência de inimigos e gerenciamento de estado.
+A utilização dessas tecnologias possibilitou a construção de uma arquitetura própria, contemplando sistemas de interação, animação, colisão, gravidade, progressão, gerenciamento de eventos, inteligência de inimigos, gerenciamento de estado e persistência de dados.
+
+### Design gráfico e animação
+
+A produção, edição e tratamento dos recursos visuais envolveram a utilização das seguintes ferramentas:
+
+- Adobe Photoshop
+- Adobe Animate
+- Adobe Flash
+- Microsoft Fotos
+
+Essas ferramentas contribuíram para a criação, edição e organização de personagens, cenários, objetos, interfaces, sprites, animações e demais elementos que compõem a identidade visual do jogo.
+
+### Produção sonora
+
+A produção, edição e tratamento dos recursos sonoros envolveram a utilização das seguintes ferramentas:
+
+- REAPER
+- Audacity
+
+Os recursos sonoros foram trabalhados considerando sua integração com os ambientes, as mecânicas, as interações e os acontecimentos ao longo da jornada do jogador.
+
+### Inteligência artificial generativa
+
+A inteligência artificial generativa desempenhou um papel importante durante o processo de desenvolvimento do xandexDev, atuando como ferramenta de apoio à criatividade, à aprendizagem, à experimentação e à resolução de problemas.
+
+Foram utilizadas diferentes plataformas de inteligência artificial:
+
+- ChatGPT — OpenAI.
+- Claude — Anthropic.
+- Gemini — Google.
+
+A utilização dessas ferramentas contribuiu para diferentes atividades ao longo do projeto:
+
+- Discussão e amadurecimento de ideias.
+- Planejamento e documentação.
+- Concepção e produção de recursos gráficos.
+- Desenvolvimento, análise e revisão de código.
+- Discussão de soluções arquiteturais.
+- Identificação e correção de problemas.
+- Criação de ferramentas auxiliares de desenvolvimento.
+- Refinamento e balanceamento das mecânicas.
+
+O processo de desenvolvimento ocorreu de maneira colaborativa e iterativa, combinando os recursos oferecidos pela inteligência artificial com conhecimentos técnicos, experiência, direção criativa, análise crítica, experimentação e validação humana.
+
+### Ambiente de execução, testes e depuração
+
+Durante o desenvolvimento, foram utilizados navegadores web para execução, inspeção, testes e depuração do jogo:
+
+- Mozilla Firefox
+- Microsoft Edge
+
+A utilização desses ambientes contribuiu para a análise do comportamento do jogo, identificação de problemas e validação de suas funcionalidades.
+
+### Ferramentas próprias de desenvolvimento
+
+Além das ferramentas disponíveis no mercado, o projeto envolveu a construção de ferramentas próprias para atender às necessidades identificadas durante seu desenvolvimento:
+
+- Fiscal — inspeção e acompanhamento de informações do jogo.
+- Console — visualização de informações e apoio à depuração.
+- Debug — identificação e análise de problemas.
+- Sokoban.html — ferramenta auxiliar de empacotamento e balanceamento.
+
+Essas ferramentas também fazem parte da proposta educacional do projeto e serão apresentadas progressivamente neste repositório.
+
+### Documentação e compartilhamento
+
+O GitHub foi adotado como repositório oficial do xandexDev, destinado à organização, documentação, publicação e compartilhamento dos materiais produzidos durante o desenvolvimento.
+
+---
+
+O xandexDev demonstra como diferentes tecnologias, ferramentas e áreas do conhecimento podem ser integradas na construção de um jogo digital.
+
+Mais do que apresentar uma solução tecnológica, o projeto busca evidenciar a importância da criatividade, da experimentação, da aprendizagem contínua e da capacidade de integrar diferentes recursos na transformação de uma ideia em um produto digital.
 
 ## 🚀 Uma jornada compartilhada
 
