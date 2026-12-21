@@ -34,15 +34,15 @@ O projeto possui ainda uma dimensão educacional voltada ao seu próprio process
 
 Este repositório foi criado para compartilhar:</br>
 
-Documentação e planejamento de projetos.
-Conceitos de programação aplicados na prática.
-Arquitetura e engenharia de software.
-Design, recursos gráficos e animação.
-Produção e implementação de recursos sonoros.
-Mecânicas, sistemas de jogo e simulações.
-Ferramentas de desenvolvimento.
-Código-fonte.
-Experiências, desafios e soluções encontrados durante a produção.
+Documentação e planejamento de projetos.</br>
+Conceitos de programação aplicados na prática.</br>
+Arquitetura e engenharia de software.</br>
+Design, recursos gráficos e animação.</br>
+Produção e implementação de recursos sonoros.</br>
+Mecânicas, sistemas de jogo e simulações.</br>
+Ferramentas de desenvolvimento.</br>
+Código-fonte.</br>
+Experiências, desafios e soluções encontrados durante a produção.</br>
 A iniciativa busca oferecer a estudantes, professores, profissionais e entusiastas da tecnologia um ambiente de estudo, reflexão e experimentação, incentivando a aplicação dos conhecimentos adquiridos em diferentes contextos acadêmicos, profissionais e pessoais.
 
 ## 🕹️ A jornada do jogador
