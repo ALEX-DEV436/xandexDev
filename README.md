@@ -48,11 +48,27 @@ A iniciativa busca oferecer a estudantes, professores, profissionais e entusiast
 
 ## 🕹️ A jornada do jogador
 
-No universo do xandexDev, o jogador percorre uma jornada que começa no ambiente acadêmico e avança pelo universo profissional do desenvolvimento de software.
+No universo do xandexDev, o jogador percorre uma jornada de formação, aprendizado e desenvolvimento profissional, iniciando sua trajetória no ambiente acadêmico e avançando progressivamente pelo universo do desenvolvimento de software até alcançar o empreendedorismo.
 
-Durante essa experiência, poderá explorar ambientes, interagir com personagens, resolver desafios de lógica, adquirir conhecimentos, administrar recursos e enfrentar inimigos inspirados em problemas reais da programação.
+Ao longo dessa jornada, o jogador é apresentado a diferentes ambientes, personagens, situações e desafios que representam aspectos da vida acadêmica e profissional. A evolução do personagem está diretamente relacionada à aquisição de conhecimentos, ao cumprimento de missões, à resolução de problemas e às decisões tomadas durante o percurso.
 
-Bugs, código legado, conflitos de código, débitos técnicos e outros desafios da tecnologia ganham vida dentro do jogo.
+A experiência reúne diferentes mecânicas e sistemas de jogo:
+
+- Exploração de ambientes acadêmicos e profissionais.
+- Interação com personagens que representam diferentes funções e perfis profissionais.
+- Resolução de desafios de lógica inspirados no clássico Sokoban.
+- Aquisição de conhecimentos, experiência e habilidades.
+- Cumprimento de missões e objetivos.
+- Administração de recursos financeiros e realização de investimentos.
+- Gerenciamento de energia e utilização estratégica de itens.
+- Construção progressiva do currículo do personagem.
+- Enfrentamento de inimigos inspirados em problemas reais do desenvolvimento de software.
+
+Bugs, código legado, conflitos de código, vazamentos de memória, prazos de entrega, débitos técnicos e outros desafios da tecnologia ganham vida dentro do jogo, transformando conceitos abstratos em situações interativas.
+
+A progressão do jogador não está limitada à superação de obstáculos. Ela envolve também planejamento, organização, administração de recursos, escolhas estratégicas e compreensão da importância da aprendizagem contínua.
+
+Ao concluir sua jornada, o jogador terá vivenciado, de maneira lúdica e simbólica, diferentes etapas da formação e da evolução profissional, compreendendo que o desenvolvimento de uma carreira é resultado de um processo contínuo de aprendizagem, experiência e tomada de decisões.
 
 ## 💻 Tecnologias utilizadas
 
