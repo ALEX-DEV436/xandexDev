@@ -26,19 +26,24 @@ Nossa proposta é transformar o processo de construção do jogo em um laborató
 
 ## 🎯 Propósito educacional
 
-O principal objetivo do xandexDev é incentivar estudantes, professores, entusiastas da tecnologia e futuros desenvolvedores a criarem seus próprios jogos digitais.
+O xandexDev tem como propósito contribuir para a formação acadêmica, profissional e pessoal do jogador, utilizando o universo do desenvolvimento de software como cenário para uma experiência de aprendizagem interativa.
+
+Ao longo da jornada, o jogador é estimulado a adquirir conhecimentos, desenvolver o raciocínio lógico, solucionar problemas, administrar recursos, tomar decisões e compreender a importância da formação contínua. Conceitos de educação financeira, planejamento, desenvolvimento profissional e empreendedorismo também fazem parte dessa experiência.
+
+O projeto possui ainda uma dimensão educacional voltada ao seu próprio processo de construção, utilizando o desenvolvimento do jogo como laboratório de aprendizagem e experimentação multidisciplinar.
 
 Este repositório foi criado para compartilhar:
 
-- Documentação de desenvolvimento de jogos.
-- Conceitos de programação aplicados na prática.
-- Recursos gráficos e sonoros.
-- Mecânicas e sistemas de jogo.
-- Ferramentas de desenvolvimento.
-- Código-fonte.
-- Experiências, desafios e soluções encontrados durante a produção.
-
-A proposta não é simplesmente ensinar a reproduzir o xandexDev, mas incentivar cada pessoa a desenvolver suas próprias ideias.
+Documentação e planejamento de projetos.
+Conceitos de programação aplicados na prática.
+Arquitetura e engenharia de software.
+Design, recursos gráficos e animação.
+Produção e implementação de recursos sonoros.
+Mecânicas, sistemas de jogo e simulações.
+Ferramentas de desenvolvimento.
+Código-fonte.
+Experiências, desafios e soluções encontrados durante a produção.
+A iniciativa busca oferecer a estudantes, professores, profissionais e entusiastas da tecnologia um ambiente de estudo, reflexão e experimentação, incentivando a aplicação dos conhecimentos adquiridos em diferentes contextos acadêmicos, profissionais e pessoais.
 
 ## 🕹️ A jornada do jogador
 
