@@ -180,7 +180,6 @@ A intenção é permitir que os visitantes compreendam não apenas o resultado f
 Nesta primeira etapa, apresentaremos dois documentos fundamentais para o planejamento de um jogo digital:
 
 - **Game Design Document (GDD) — versão 1.0**
-- **Checklist de produção — versão 1.0**
 
 Esses materiais poderão servir como referência para estudantes e desenvolvedores que desejam organizar seus próprios projetos.
 
