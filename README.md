@@ -8,11 +8,19 @@
 
 **Uma jornada de aprendizado, programação e desenvolvimento de jogos digitais.**
 
-![Licença CC0](https://img.shields.io/badge/Licen%C3%A7a-CC0%201.0-green)
+![Licença](https://img.shields.io/badge/Licen%C3%A7a-MIT%20%7C%20CC%20BY%20%7C%20CC%20BY--NC-green)
 ![HTML5](https://img.shields.io/badge/HTML-5-E34F26)
 ![CSS3](https://img.shields.io/badge/CSS-3-1572B6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-E8C419)
 ![Projeto educacional](https://img.shields.io/badge/Projeto-Educacional-0078D4)
+
+<!-- Imagem do jogo: descomente após publicar um print ou cenário.
+<p align="center">
+  <img src="assets/backgrounds/prologo.png" alt="Campus do xandexDev" width="700">
+</p>
+-->
+
+**📄 [Ler o Game Design Document (GDD 1.0)](docs/xandexDev_GDD_1.0.pdf)** · **▶️ [Jogar no Portal Lúdico](https://portaludico.com.br)**
 
 ## 🎮 Sobre o projeto
 
@@ -20,17 +28,21 @@ O xandexDev é um jogo digital educacional que representa, de forma interativa e
 
 O projeto explora diferentes áreas do conhecimento envolvidas no desenvolvimento de soluções digitais, integrando programação, engenharia de software, design, animação, produção sonora, game design e desenvolvimento web, sob uma perspectiva multidisciplinar.
 
-Nascido de uma implementação do clássico Sokoban, o xandexDev evoluiu para um universo próprio, no qual aprender, explorar, superar desafios, adquirir conhecimento e desenvolver competências fazem parte da experiência do jogador.
+Nascido de uma implementação do clássico Sokoban, o xandexDev evoluiu para um universo próprio, no qual aprender, explorar, superar desafios e desenvolver competências fazem parte da experiência do jogador.
 
-Nossa proposta é transformar o processo de construção do jogo em um laboratório de aprendizagem, compartilhando conhecimentos, técnicas, ferramentas, decisões e experiências que envolvem as diferentes etapas do desenvolvimento de um jogo digital.
+## 🧪 Um jogo que também é campo de treino
+
+O xandexDev não foi feito apenas para os outros jogarem. Ele foi construído também como o meu próprio ambiente de treino: um lugar permanente para praticar programação, animação, som, arte e level design.
+
+Quem começa a estudar desenvolvimento de jogos muitas vezes aprende uma técnica e não tem onde aplicá-la. Aqui, cada sistema do jogo foi pensado para que uma habilidade possa ser exercitada nele: o personagem de traço simples deixa a animação em evidência, cada ação tem seu som, os níveis são independentes para receber experimentos, e o código roda em qualquer navegador, sem instalação.
+
+É essa ideia que quero compartilhar: **construa o seu próprio campo de treino.**
 
 ## 🎯 Propósito educacional
 
 O xandexDev tem como propósito contribuir para a formação acadêmica, profissional e pessoal do jogador, utilizando o universo do desenvolvimento de software como cenário para uma experiência de aprendizagem interativa.
 
 Ao longo da jornada, o jogador é estimulado a adquirir conhecimentos, desenvolver o raciocínio lógico, solucionar problemas, administrar recursos, tomar decisões e compreender a importância da formação contínua. Conceitos de educação financeira, planejamento, desenvolvimento profissional e empreendedorismo também fazem parte dessa experiência.
-
-O projeto possui ainda uma dimensão educacional voltada ao seu próprio processo de construção, utilizando o desenvolvimento do jogo como laboratório de aprendizagem e experimentação multidisciplinar.
 
 Este repositório foi criado para compartilhar:
 
@@ -44,13 +56,11 @@ Este repositório foi criado para compartilhar:
 - Código-fonte.
 - Experiências, desafios e soluções encontrados durante a produção.
 
-A iniciativa busca oferecer a estudantes, professores, profissionais e entusiastas da tecnologia um ambiente de estudo, reflexão e experimentação, incentivando a aplicação dos conhecimentos adquiridos em diferentes contextos acadêmicos, profissionais e pessoais.
+A iniciativa busca oferecer a estudantes, professores, profissionais e entusiastas da tecnologia um ambiente de estudo, reflexão e experimentação.
 
 ## 🕹️ A jornada do jogador
 
-No universo do xandexDev, o jogador percorre uma jornada de formação, aprendizado e desenvolvimento profissional, iniciando sua trajetória no ambiente acadêmico e avançando progressivamente pelo universo do desenvolvimento de software até alcançar o empreendedorismo.
-
-Ao longo dessa jornada, o jogador é apresentado a diferentes ambientes, personagens, situações e desafios que representam aspectos da vida acadêmica e profissional. A evolução do personagem está diretamente relacionada à aquisição de conhecimentos, ao cumprimento de missões, à resolução de problemas e às decisões tomadas durante o percurso.
+No universo do xandexDev, o jogador inicia sua trajetória no ambiente acadêmico e avança progressivamente pelo desenvolvimento de software até alcançar o empreendedorismo. A evolução do personagem está ligada à aquisição de conhecimentos, ao cumprimento de missões, à resolução de problemas e às decisões tomadas durante o percurso.
 
 A experiência reúne diferentes mecânicas e sistemas de jogo:
 
@@ -66,104 +76,41 @@ A experiência reúne diferentes mecânicas e sistemas de jogo:
 
 Bugs, código legado, conflitos de código, vazamentos de memória, prazos de entrega, débitos técnicos e outros desafios da tecnologia ganham vida dentro do jogo, transformando conceitos abstratos em situações interativas.
 
-A progressão do jogador não está limitada à superação de obstáculos. Ela envolve também planejamento, organização, administração de recursos, escolhas estratégicas e compreensão da importância da aprendizagem contínua.
+Ao concluir sua jornada, o jogador terá vivenciado, de maneira lúdica e simbólica, diferentes etapas da formação profissional, compreendendo que uma carreira é resultado de um processo contínuo de aprendizagem, experiência e tomada de decisões.
 
-Ao concluir sua jornada, o jogador terá vivenciado, de maneira lúdica e simbólica, diferentes etapas da formação e da evolução profissional, compreendendo que o desenvolvimento de uma carreira é resultado de um processo contínuo de aprendizagem, experiência e tomada de decisões.
+## 💻 Tecnologias e ferramentas
 
-## 💻 Tecnologias utilizadas
+O jogo foi desenvolvido com tecnologias fundamentais da web, sem engine de jogos, o que possibilitou a construção de uma arquitetura própria: interação, animação, colisão, gravidade, progressão, eventos, inteligência de inimigos, gerenciamento de estado e persistência de dados.
 
-O desenvolvimento do xandexDev envolveu a integração de diferentes tecnologias, ferramentas e conhecimentos, abrangendo programação, engenharia de software, design gráfico, animação, produção sonora, documentação e inteligência artificial generativa.
+| Área | Ferramentas | Uso no projeto |
+|---|---|---|
+| Programação | HTML5, CSS3, JavaScript, JSON, LocalStorage | Estrutura, sistemas do jogo, salvamento e backup |
+| Arte e animação | Adobe Photoshop, Adobe Animate, Adobe Flash, Microsoft Fotos | Personagens, cenários, objetos, interfaces, sprites e animações |
+| Som | REAPER, Audacity | Efeitos e trilhas integrados às ações e aos ambientes |
+| Inteligência artificial | ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google), Copilot (Microsoft) | Ideias, documentação, recursos gráficos, revisão de código, arquitetura, ferramentas auxiliares e balanceamento |
+| Testes e depuração | Google Chrome, Microsoft Edge, Mozilla Firefox | Execução, inspeção e validação do jogo |
+| Repositório | GitHub | Organização, documentação e publicação dos materiais |
 
-### Desenvolvimento e programação
-
-O jogo foi desenvolvido utilizando tecnologias fundamentais da web, sem a utilização de uma engine de jogos convencional:
-
-- HTML5
-- CSS3
-- JavaScript
-- JSON
-- LocalStorage
-
-A utilização dessas tecnologias possibilitou a construção de uma arquitetura própria, contemplando sistemas de interação, animação, colisão, gravidade, progressão, gerenciamento de eventos, inteligência de inimigos, gerenciamento de estado e persistência de dados.
-
-### Design gráfico e animação
-
-A produção, edição e tratamento dos recursos visuais envolveram a utilização das seguintes ferramentas:
-
-- Adobe Photoshop
-- Adobe Animate
-- Adobe Flash
-- Microsoft Fotos
-
-Essas ferramentas contribuíram para a criação, edição e organização de personagens, cenários, objetos, interfaces, sprites, animações e demais elementos que compõem a identidade visual do jogo.
-
-### Produção sonora
-
-A produção, edição e tratamento dos recursos sonoros envolveram a utilização das seguintes ferramentas:
-
-- REAPER
-- Audacity
-
-Os recursos sonoros foram trabalhados considerando sua integração com os ambientes, as mecânicas, as interações e os acontecimentos ao longo da jornada do jogador.
-
-### Inteligência artificial generativa
-
-A inteligência artificial generativa desempenhou um papel importante durante o processo de desenvolvimento do xandexDev, atuando como ferramenta de apoio à criatividade, à aprendizagem, à experimentação e à resolução de problemas.
-
-Foram utilizadas diferentes plataformas de inteligência artificial:
-
-- ChatGPT — OpenAI.
-- Claude — Anthropic.
-- Gemini — Google.
-
-A utilização dessas ferramentas contribuiu para diferentes atividades ao longo do projeto:
-
-- Discussão e amadurecimento de ideias.
-- Planejamento e documentação.
-- Concepção e produção de recursos gráficos.
-- Desenvolvimento, análise e revisão de código.
-- Discussão de soluções arquiteturais.
-- Identificação e correção de problemas.
-- Criação de ferramentas auxiliares de desenvolvimento.
-- Refinamento e balanceamento das mecânicas.
-
-O processo de desenvolvimento ocorreu de maneira colaborativa e iterativa, combinando os recursos oferecidos pela inteligência artificial com conhecimentos técnicos, experiência, direção criativa, análise crítica, experimentação e validação humana.
-
-### Ambiente de execução, testes e depuração
-
-Durante o desenvolvimento, foram utilizados navegadores web para execução, inspeção, testes e depuração do jogo:
-
-- Mozilla Firefox
-- Microsoft Edge
-
-A utilização desses ambientes contribuiu para a análise do comportamento do jogo, identificação de problemas e validação de suas funcionalidades.
+A inteligência artificial atuou como apoio à criatividade, à aprendizagem e à resolução de problemas. O processo foi colaborativo e iterativo, combinando esses recursos com conhecimento técnico, direção criativa, análise crítica e validação humana.
 
 ### Ferramentas próprias de desenvolvimento
 
-Além das ferramentas disponíveis no mercado, o projeto envolveu a construção de ferramentas próprias para atender às necessidades identificadas durante seu desenvolvimento:
+Além das ferramentas de mercado, o projeto construiu as suas próprias:
 
-- Fiscal — inspeção e acompanhamento de informações do jogo.
-- Console — visualização de informações e apoio à depuração.
-- Debug — identificação e análise de problemas.
-- Sokoban.html — ferramenta auxiliar de empacotamento e balanceamento.
+| Ferramenta | Acesso | Função |
+|---|---|---|
+| Console | Tecla C | Mensagens, erros e comandos para saltar entre níveis |
+| Debug | Configuração | Desenho das áreas de colisão, interação e coordenadas na tela |
+| Fiscal | Tecla Q | Diagnóstico dos sistemas carregados, das chamadas e do save |
+| Central de produção (`sokoban.html`) | Arquivo à parte | Transporte do projeto entre computadores, verificação de integridade e apoio ao balanceamento |
+
+A central de produção usa a API de acesso a arquivos do navegador e funciona no **Google Chrome** ou no **Microsoft Edge**.
 
 Essas ferramentas também fazem parte da proposta educacional do projeto e serão apresentadas progressivamente neste repositório.
 
-### Documentação e compartilhamento
-
-O GitHub foi adotado como repositório oficial do xandexDev, destinado à organização, documentação, publicação e compartilhamento dos materiais produzidos durante o desenvolvimento.
-
----
-
-O xandexDev demonstra como diferentes tecnologias, ferramentas e áreas do conhecimento podem ser integradas na construção de um jogo digital.
-
-Mais do que apresentar uma solução tecnológica, o projeto busca evidenciar a importância da criatividade, da experimentação, da aprendizagem contínua e da capacidade de integrar diferentes recursos na transformação de uma ideia em um produto digital.
-
 ## 🚀 Uma jornada compartilhada
 
-O xandexDev já foi desenvolvido. Entretanto, sua publicação neste repositório acontecerá progressivamente, seguindo uma sequência didática inspirada nas etapas de produção de um jogo digital.
-
-A intenção é permitir que os visitantes compreendam não apenas o resultado final, mas também o processo de construção.
+O xandexDev já foi desenvolvido. Sua publicação neste repositório acontecerá progressivamente, seguindo uma sequência didática inspirada nas etapas de produção de um jogo digital. A intenção é que os visitantes compreendam não apenas o resultado final, mas também o processo de construção.
 
 | Etapa | Conteúdo | Situação |
 |---|---|---|
@@ -177,11 +124,11 @@ A intenção é permitir que os visitantes compreendam não apenas o resultado f
 
 ## 📚 Pré-produção
 
-Nesta primeira etapa, apresentaremos dois documentos fundamentais para o planejamento de um jogo digital:
+Nesta primeira etapa, apresento o documento que orienta todo o projeto:
 
-- **Game Design Document (GDD) — versão 1.0**
+- **[Game Design Document (GDD) — versão 1.0](docs/xandexDev_GDD_1.0.pdf)**
 
-Esses materiais poderão servir como referência para estudantes e desenvolvedores que desejam organizar seus próprios projetos.
+O GDD foi escrito como um documento de pré-produção, como se o jogo ainda fosse ser construído. Assim, ele pode servir de guia e de modelo para estudantes e desenvolvedores que desejam planejar os seus próprios projetos.
 
 ## 📁 Estrutura do repositório
 
@@ -202,11 +149,18 @@ Os diretórios serão preenchidos progressivamente, preservando a estrutura orig
 
 ## 🔓 Licenciamento
 
-Os materiais disponibilizados neste repositório estão sob a licença **[Creative Commons Zero v1.0 Universal (CC0-1.0)](LICENSE)**, respeitados os direitos de terceiros e os limites da legislação aplicável.
+Cada tipo de material deste repositório tem a sua licença:
 
-Você pode estudar, copiar, modificar, compartilhar e reutilizar os materiais, inclusive na criação de novos projetos comerciais.
+| Material | Licença | O que você pode fazer |
+|---|---|---|
+| Documentação (`docs/`), incluindo o GDD | [CC BY 4.0](docs/LICENSE) | Copiar, adaptar e usar, inclusive comercialmente, citando a autoria |
+| Código-fonte (`js/`, `css/`, `index.html` e ferramentas) | [MIT](LICENSE) | Usar, modificar e distribuir, mantendo o aviso de autoria |
+| Arte, animação e som (`assets/`) | [CC BY-NC 4.0](assets/LICENSE) | Estudar e reutilizar sem fins comerciais, citando a autoria |
+| Nome e identidade "xandexDev" | Todos os direitos reservados | — |
 
-O conhecimento compartilhado aqui existe para ser utilizado.
+**Como dar o crédito:** "xandexDev, de Alexandre José de Lima — github.com/ALEX-DEV436/xandexDev".
+
+O conhecimento compartilhado aqui existe para ser utilizado. Use o GDD como modelo, estude o código, aprenda com as ferramentas e crie o seu próprio jogo.
 
 ## 👨‍💻 Autor
 
@@ -219,4 +173,3 @@ Projeto independente que une tecnologia, educação, criatividade e desenvolvime
 ---
 
 **Não queremos apenas que você jogue o xandexDev. Queremos incentivar você a criar seu próprio jogo.**
-
