@@ -34,7 +34,7 @@ Nascido de uma implementação do clássico Sokoban, o xandexDev evoluiu para um
 
 O xandexDev não foi feito apenas para os outros jogarem. Ele foi construído também como o meu próprio ambiente de treino: um lugar permanente para praticar programação, animação, som, arte e level design.
 
-Quem começa a estudar desenvolvimento de jogos muitas vezes aprende uma técnica e não tem onde aplicá-la. Aqui, cada sistema do jogo foi pensado para que uma habilidade possa ser exercitada nele: o personagem de traço simples deixa a animação em evidência, cada ação tem seu som, os níveis são independentes para receber experimentos, e o código roda em qualquer navegador, sem instalação.
+Quem começa a estudar desenvolvimento de jogos muitas vezes aprende uma técnica e não tem onde aplicá-la. Aqui, cada sistema do jogo foi pensado para que uma habilidade possa ser exercitada nele: o personagem de traço simples deixa a animação em evidência, cada ação tem seu som, os níveis são independentes para receber experimentos. O jogo utiliza tecnologias nativas da Web e pode ser executado diretamente na maioria dos navegadores modernos, sem necessidade de instalação.
 
 É essa ideia que quero compartilhar: **construa o seu próprio campo de treino.**
 
