@@ -110,7 +110,9 @@ Essas ferramentas também fazem parte da proposta educacional do projeto e serã
 
 ## 🚀 Uma jornada compartilhada
 
-O xandexDev já foi desenvolvido. Sua publicação neste repositório acontecerá progressivamente, seguindo uma sequência didática inspirada nas etapas de produção de um jogo digital. A intenção é que os visitantes compreendam não apenas o resultado final, mas também o processo de construção.
+O xandexDev será desenvolvido durante o ano de 2027. 
+Sua publicação neste repositório acontecerá progressivamente, seguindo uma sequência didática inspirada nas etapas de produção de um jogo digital. 
+A intenção é que os visitantes compreendam não apenas o resultado final, mas também o processo de construção.
 
 | Etapa | Conteúdo | Situação |
 |---|---|---|
