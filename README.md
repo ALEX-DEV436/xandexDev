@@ -172,4 +172,4 @@ Projeto independente que une tecnologia, educação, criatividade e desenvolvime
 
 ---
 
-**Não queremos apenas que você jogue o xandexDev. Queremos incentivar você a criar seu próprio jogo.**
+**Quero despertar a curiosidade, incentivar a aprendizagem e demonstrar como o conhecimento, a criatividade e a tecnologia podem transformar ideias em projetos reais.**
