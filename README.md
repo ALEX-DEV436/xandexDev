@@ -4,6 +4,10 @@
 </p>
 -->
 
+<p align="center">
+  <img src="assets/branding/logo.png" alt="xandexDev" width="300">
+</p>
+
 # xandexDev
 
 **Uma jornada de aprendizado, programação e desenvolvimento de jogos digitais.**
