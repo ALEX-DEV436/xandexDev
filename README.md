@@ -1,9 +1,3 @@
-<!-- Identidade visual: descomente após publicar assets/icones/logo.png.
-<p align="center">
-  <img src="assets/icones/logo.png" alt="xandexDev" width="350">
-</p>
--->
-
 <p align="center">
   <img src="assets/branding/logo.png" alt="xandexDev" width="300">
 </p>
