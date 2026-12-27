@@ -18,11 +18,6 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-E8C419)
 ![Projeto educacional](https://img.shields.io/badge/Projeto-Educacional-0078D4)
 
-<!-- Imagem do jogo: descomente após publicar um print ou cenário.
-<p align="center">
-  <img src="assets/backgrounds/prologo.png" alt="Campus do xandexDev" width="700">
-</p>
--->
 
 **📄 [Ler o Game Design Document (GDD 1.0)](docs/xandexDev_GDD_1.0.pdf)** · **🚧 [Jogo em desenvolvimento: acompanhe no Portal Lúdico](https://portaludico.com.br)**
 
@@ -34,7 +29,9 @@ O projeto explora diferentes áreas do conhecimento envolvidas no desenvolviment
 
 programação, engenharia de software, design, animação, produção sonora, game design e desenvolvimento web, sob uma perspectiva multidisciplinar.
 
-O xandexDev nasceu quando revisitei um código que havia estudado anos atrás, de um jogo chamado Ledix, inspirado no clássico Sokoban e desenvolvido em ActionScript 2.0.A ideia evoluiu para um universo próprio, no qual aprender, explorar, superar desafios e desenvolver competências fazem parte da experiência do jogador. e evoluiu, para um universo próprio, no qual aprender, explorar, superar desafios e desenvolver competências fazem parte da experiência do jogador.
+O xandexDev nasceu quando revisitei um código que havia estudado anos atrás, de um jogo chamado Ledix, inspirado no clássico Sokoban e desenvolvido em ActionScript 2.0.
+
+A ideia evoluiu para um universo próprio, no qual aprender, explorar, superar desafios e desenvolver competências fazem parte da experiência do jogador.
 
 ## 🧪 Um jogo que também é campo de treino
 
@@ -56,7 +53,7 @@ O jogo utilizará tecnologias nativas da Web e poderá ser executado diretamente
 
 O xandexDev tem como propósito contribuir para a formação acadêmica, profissional e pessoal do jogador, utilizando o universo do desenvolvimento de software como cenário para uma experiência de aprendizagem interativa.
 
-Ao longo da jornada, o jogador é estimulado a adquirir conhecimentos, desenvolver o raciocínio lógico, solucionar problemas, administrar recursos inclusive financeiros, tomar decisões e compreender a importância da formação contínua. 
+Ao longo da jornada, o jogador é estimulado a adquirir conhecimentos, desenvolver o raciocínio lógico, solucionar problemas, administrar recursos, inclusive financeiros, tomar decisões e compreender a importância da formação contínua.
 
 Conceitos de educação financeira, planejamento, desenvolvimento profissional e empreendedorismo também fazem parte dessa experiência.
 
