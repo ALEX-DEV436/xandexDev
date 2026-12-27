@@ -20,7 +20,7 @@
 </p>
 -->
 
-**📄 [Ler o Game Design Document (GDD 1.0)](docs/xandexDev_GDD_1.0.pdf)** · **▶️ [Jogar no Portal Lúdico](https://portaludico.com.br)**
+**📄 [Ler o Game Design Document (GDD 1.0)](docs/xandexDev_GDD_1.0.pdf)** · **🚧 [Jogo em desenvolvimento: acompanhe no Portal Lúdico](https://portaludico.com.br)**
 
 ## 🎮 Sobre o projeto
 
@@ -32,9 +32,9 @@ Nascido de uma implementação do clássico Sokoban, o xandexDev evoluiu para um
 
 ## 🧪 Um jogo que também é campo de treino
 
-O xandexDev não foi feito apenas para os outros jogarem. Ele foi construído também como o meu próprio ambiente de treino: um lugar permanente para praticar programação, animação, som, arte e level design.
+O xandexDev não está sendo feito apenas para os outros jogarem. Ele está sendo construído também como o meu próprio ambiente de treino: um lugar permanente para praticar programação, animação, som, arte e level design.
 
-Quem começa a estudar desenvolvimento de jogos muitas vezes aprende uma técnica e não tem onde aplicá-la. Aqui, cada sistema do jogo foi pensado para que uma habilidade possa ser exercitada nele: o personagem de traço simples deixa a animação em evidência, cada ação tem seu som, os níveis são independentes para receber experimentos. O jogo utiliza tecnologias nativas da Web e pode ser executado diretamente na maioria dos navegadores modernos, sem necessidade de instalação.
+Quem começa a estudar desenvolvimento de jogos muitas vezes aprende uma técnica e não tem onde aplicá-la. Aqui, cada sistema do jogo foi pensado para que uma habilidade possa ser exercitada nele: o personagem de traço simples deixa a animação em evidência, cada ação tem seu som e os níveis são independentes para receber experimentos. O jogo utilizará tecnologias nativas da Web e poderá ser executado diretamente na maioria dos navegadores modernos, sem necessidade de instalação.
 
 É essa ideia que quero compartilhar: **construa o seu próprio campo de treino.**
 
@@ -80,7 +80,7 @@ Ao concluir sua jornada, o jogador terá vivenciado, de maneira lúdica e simbó
 
 ## 💻 Tecnologias e ferramentas
 
-O jogo foi desenvolvido com tecnologias fundamentais da web, sem engine de jogos, o que possibilitou a construção de uma arquitetura própria: interação, animação, colisão, gravidade, progressão, eventos, inteligência de inimigos, gerenciamento de estado e persistência de dados.
+O jogo está sendo desenvolvido com tecnologias fundamentais da web, sem engine de jogos, o que possibilita a construção de uma arquitetura própria: interação, animação, colisão, gravidade, progressão, eventos, inteligência de inimigos, gerenciamento de estado e persistência de dados.
 
 | Área | Ferramentas | Uso no projeto |
 |---|---|---|
@@ -91,11 +91,11 @@ O jogo foi desenvolvido com tecnologias fundamentais da web, sem engine de jogos
 | Testes e depuração | Google Chrome, Microsoft Edge, Mozilla Firefox | Execução, inspeção e validação do jogo |
 | Repositório | GitHub | Organização, documentação e publicação dos materiais |
 
-A inteligência artificial atuou como apoio à criatividade, à aprendizagem e à resolução de problemas. O processo foi colaborativo e iterativo, combinando esses recursos com conhecimento técnico, direção criativa, análise crítica e validação humana.
+A inteligência artificial atua como apoio à criatividade, à aprendizagem e à resolução de problemas. O processo é colaborativo e iterativo, combinando esses recursos com conhecimento técnico, direção criativa, análise crítica e validação humana.
 
 ### Ferramentas próprias de desenvolvimento
 
-Além das ferramentas de mercado, o projeto construiu as suas próprias:
+Além das ferramentas de mercado, o projeto terá as suas próprias:
 
 | Ferramenta | Acesso | Função |
 |---|---|---|
@@ -104,13 +104,13 @@ Além das ferramentas de mercado, o projeto construiu as suas próprias:
 | Fiscal | Tecla Q | Diagnóstico dos sistemas carregados, das chamadas e do save |
 | Central de produção (`sokoban.html`) | Arquivo à parte | Transporte do projeto entre computadores, verificação de integridade e apoio ao balanceamento |
 
-A central de produção usa a API de acesso a arquivos do navegador e funciona no **Google Chrome** ou no **Microsoft Edge**.
+A central de produção usará a API de acesso a arquivos do navegador e funcionará no **Google Chrome** ou no **Microsoft Edge**.
 
 Essas ferramentas também fazem parte da proposta educacional do projeto e serão apresentadas progressivamente neste repositório.
 
 ## 🚀 Uma jornada compartilhada
 
-O xandexDev será desenvolvido durante o ano de 2027.</br> 
+O xandexDev será desenvolvido durante o ano de 2027.<br>
 Sua publicação neste repositório acontecerá progressivamente, seguindo uma sequência didática inspirada nas etapas de produção de um jogo digital. 
 A intenção é que os visitantes compreendam não apenas o resultado final, mas também o processo de construção.
 
@@ -130,7 +130,7 @@ Nesta primeira etapa, apresento o documento que orienta todo o projeto:
 
 - **[Game Design Document (GDD) — versão 1.0](docs/xandexDev_GDD_1.0.pdf)**
 
-O GDD foi escrito como um documento de pré-produção, como se o jogo ainda fosse ser construído. Assim, ele pode servir de guia e de modelo para estudantes e desenvolvedores que desejam planejar os seus próprios projetos.
+O GDD foi escrito antes do desenvolvimento do jogo e orienta tudo o que será construído aqui. Ele também pode servir de guia e de modelo para estudantes e desenvolvedores que desejam planejar os seus próprios projetos.
 
 ## 📁 Estrutura do repositório
 
@@ -141,13 +141,13 @@ O GDD foi escrito como um documento de pré-produção, como se o jogo ainda fos
 | `docs/` | Documentação do projeto |
 | `js/` | Programação e sistemas do jogo |
 
-Os diretórios serão preenchidos progressivamente, preservando a estrutura original do projeto.
+Os diretórios serão preenchidos progressivamente, conforme o desenvolvimento avança.
 
 ## 🌐 Onde acompanhar o projeto
 
 - **[GitHub](https://github.com/ALEX-DEV436/xandexDev):** repositório oficial de documentação, recursos e código-fonte.
 - **LinkedIn:** publicações sobre a jornada de desenvolvimento e compartilhamento de conhecimento.
-- **[Portal Lúdico](https://portaludico.com.br):** plataforma de apresentação e execução do jogo.
+- **[Portal Lúdico](https://portaludico.com.br):** plataforma onde o jogo ficará disponível quando for lançado.
 
 ## 🔓 Licenciamento
 
