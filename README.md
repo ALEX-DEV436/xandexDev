@@ -34,7 +34,7 @@ O projeto explora diferentes áreas do conhecimento envolvidas no desenvolviment
 
 programação, engenharia de software, design, animação, produção sonora, game design e desenvolvimento web, sob uma perspectiva multidisciplinar.
 
-Quando estava pensando em um código que havia estudado anos atrás de uma jogo chamado Ledix baseado no clássico Sokoban desenvolvido em actionScript 2.0, o xandexDev nasceu e evoluiu, para um universo próprio, no qual aprender, explorar, superar desafios e desenvolver competências fazem parte da experiência do jogador.
+O xandexDev nasceu quando revisitei um código que havia estudado anos atrás, de um jogo chamado Ledix, inspirado no clássico Sokoban e desenvolvido em ActionScript 2.0.A ideia evoluiu para um universo próprio, no qual aprender, explorar, superar desafios e desenvolver competências fazem parte da experiência do jogador. e evoluiu, para um universo próprio, no qual aprender, explorar, superar desafios e desenvolver competências fazem parte da experiência do jogador.
 
 ## 🧪 Um jogo que também é campo de treino
 
@@ -46,11 +46,11 @@ um lugar permanente e particular para praticar programação, animação, som, a
 
 Aqui, cada sistema do jogo foi pensado para que uma habilidade possa ser exercitada nele: 
 
-o personagem será limpo com traços simples estilo boneco palito deixa a animação mais em evidência, cada ação terá seu som e os níveis serão independentes para receber experimentos. 
+O personagem terá traços simples, no estilo boneco palito, para deixar a animação mais em evidência. Cada ação terá seu próprio som e os níveis serão independentes, permitindo a realização de diferentes experimentos.
 
 O jogo utilizará tecnologias nativas da Web e poderá ser executado diretamente na maioria dos navegadores modernos, sem necessidade de instalação.
 
-É essa ideia que pretendo compartilhar: **Desenvolvedores construa o seu próprio campo de treino.**
+É essa ideia que pretendo compartilhar: **Desenvolvedores, construam o seu próprio campo de treino.**
 
 ## 🎯 Propósito educacional
 
@@ -76,9 +76,9 @@ A iniciativa busca oferecer a estudantes, professores, profissionais e entusiast
 
 ## 🕹️ A jornada do jogador
 
-No universo do xandexDev, o jogador iniciará sua trajetória no ambiente acadêmico, vai avançar progressivamente pelo desenvolvimento de software até alcançar a fase de empreendedorismo. 
+No universo do xandexDev, o jogador iniciará sua trajetória no ambiente acadêmico e avançará progressivamente pelo universo do desenvolvimento de software até alcançar a fase de empreendedorismo. 
 
-A evolução do joagador está ligada à aquisição de conhecimentos, ao cumprimento de missões, à resolução de problemas e às decisões tomadas durante o percurso.
+A evolução do jogador está ligada à aquisição de conhecimentos, ao cumprimento de missões, à resolução de problemas e às decisões tomadas durante o percurso.
 
 A experiência reúne diferentes mecânicas e sistemas de jogo:
 
@@ -184,7 +184,7 @@ Cada tipo de material deste repositório tem a sua licença:
 
 **Como dar o crédito:** "xandexDev, de Alexandre José de Lima — github.com/ALEX-DEV436/xandexDev".
 
-O conhecimento compartilhado aqui existe para ser utilizado. Use o GDD como modelo, estude o código, aprenda com as ferramentas e crie o seu próprio jogo.
+O conhecimento compartilhado aqui existe para ser utilizado. Use a documentação como referência, estude o código, explore as ferramentas que vamos criar, experimente novas ideias e aplique os conhecimentos adquiridos em seus próprios projetos, respeitando as respectivas licenças.
 
 ## 👨‍💻 Autor
 
@@ -196,10 +196,8 @@ Projeto independente que une tecnologia, educação, criatividade e desenvolvime
 
 ---
 
-**Quero despertar a:
+**Quero despertar a curiosidade,** 
 
-curiosidade, 
+**incentivar a aprendizagem**  
 
-incentivar a aprendizagem 
-
-e demonstrar como o conhecimento, a criatividade e a tecnologia podem transformar ideias em projetos reais.**
+**e demonstrar como o conhecimento, a criatividade e a tecnologia podem transformar ideias em projetos reais.**
