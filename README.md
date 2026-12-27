@@ -38,9 +38,7 @@ O xandexDev não está sendo feito apenas para os outros jogarem.<br>
 
 Ele está sendo construído também como o meu próprio ambiente de treino: 
 
-um lugar permanente e particular para praticar programação, animação, som, arte e level design. Todo esse universo que gosto de estudar.
-
-Quem começa a estudar desenvolvimento de jogos muitas vezes aprende uma técnica e não tem onde aplicá-la. 
+um lugar permanente e particular para praticar programação, animação, som, arte e level design. Todo esse universo que eu gosto de estudar. Quem começa a estudar desenvolvimento de jogos muitas vezes aprende uma técnica e não tem onde aplicá-la. 
 
 Aqui, cada sistema do jogo foi pensado para que uma habilidade possa ser exercitada nele: 
 
@@ -54,16 +52,18 @@ O jogo utilizará tecnologias nativas da Web e poderá ser executado diretamente
 
 O xandexDev tem como propósito contribuir para a formação acadêmica, profissional e pessoal do jogador, utilizando o universo do desenvolvimento de software como cenário para uma experiência de aprendizagem interativa.
 
-Ao longo da jornada, o jogador é estimulado a adquirir conhecimentos, desenvolver o raciocínio lógico, solucionar problemas, administrar recursos, tomar decisões e compreender a importância da formação contínua. Conceitos de educação financeira, planejamento, desenvolvimento profissional e empreendedorismo também fazem parte dessa experiência.
+Ao longo da jornada, o jogador é estimulado a adquirir conhecimentos, desenvolver o raciocínio lógico, solucionar problemas, administrar recursos inclusive financeiros, tomar decisões e compreender a importância da formação contínua. 
+
+Conceitos de educação financeira, planejamento, desenvolvimento profissional e empreendedorismo também fazem parte dessa experiência.
 
 Este repositório foi criado para compartilhar:
 
-- Documentação e planejamento de projetos.
+- Documentação e planejamento do projeto xandexDev.
 - Conceitos de programação aplicados na prática.
 - Arquitetura e engenharia de software.
 - Design, recursos gráficos e animação.
 - Produção e implementação de recursos sonoros.
-- Mecânicas, sistemas de jogo e simulações.
+- Mecânicas, sistemas do jogo e simulações.
 - Ferramentas de desenvolvimento.
 - Código-fonte.
 - Experiências, desafios e soluções encontrados durante a produção.
@@ -72,7 +72,9 @@ A iniciativa busca oferecer a estudantes, professores, profissionais e entusiast
 
 ## 🕹️ A jornada do jogador
 
-No universo do xandexDev, o jogador inicia sua trajetória no ambiente acadêmico e avança progressivamente pelo desenvolvimento de software até alcançar o empreendedorismo. A evolução do personagem está ligada à aquisição de conhecimentos, ao cumprimento de missões, à resolução de problemas e às decisões tomadas durante o percurso.
+No universo do xandexDev, o jogador iniciará sua trajetória no ambiente acadêmico, vai avançar progressivamente pelo desenvolvimento de software até alcançar a fase de empreendedorismo. 
+
+A evolução do joagador está ligada à aquisição de conhecimentos, ao cumprimento de missões, à resolução de problemas e às decisões tomadas durante o percurso.
 
 A experiência reúne diferentes mecânicas e sistemas de jogo:
 
@@ -92,7 +94,9 @@ Ao concluir sua jornada, o jogador terá vivenciado, de maneira lúdica e simbó
 
 ## 💻 Tecnologias e ferramentas
 
-O jogo está sendo desenvolvido com tecnologias fundamentais da web, sem engine de jogos, o que possibilita a construção de uma arquitetura própria: interação, animação, colisão, gravidade, progressão, eventos, inteligência de inimigos, gerenciamento de estado e persistência de dados.
+O jogo está sendo desenvolvido com tecnologias fundamentais da web, sem engine de jogos, o que possibilita a construção de uma arquitetura própria: 
+
+interação, animação, colisão, gravidade, progressão, eventos, inteligência de inimigos, gerenciamento de estado e persistência de dados.
 
 | Área | Ferramentas | Uso no projeto |
 |---|---|---|
@@ -142,7 +146,9 @@ Nesta primeira etapa, apresento o documento que orienta todo o projeto:
 
 - **[Game Design Document (GDD) — versão 1.0](docs/xandexDev_GDD_1.0.pdf)**
 
-O GDD foi escrito antes do desenvolvimento do jogo e orienta tudo o que será construído aqui. Ele também pode servir de guia e de modelo para estudantes e desenvolvedores que desejam planejar os seus próprios projetos.
+O GDD foi escrito antes do desenvolvimento do jogo e orienta tudo o que será construído aqui. 
+
+Ele também pode servir de guia e de modelo para estudantes e desenvolvedores que desejam planejar os seus próprios projetos.
 
 ## 📁 Estrutura do repositório
 
@@ -186,4 +192,10 @@ Projeto independente que une tecnologia, educação, criatividade e desenvolvime
 
 ---
 
-**Quero despertar a curiosidade, incentivar a aprendizagem e demonstrar como o conhecimento, a criatividade e a tecnologia podem transformar ideias em projetos reais.**
+**Quero despertar a:
+
+curiosidade, 
+
+incentivar a aprendizagem 
+
+e demonstrar como o conhecimento, a criatividade e a tecnologia podem transformar ideias em projetos reais.**
