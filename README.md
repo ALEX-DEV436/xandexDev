@@ -26,17 +26,29 @@
 
 O xandexDev é um jogo digital educacional que representa, de forma interativa e lúdica, a jornada de formação e evolução profissional de um desenvolvedor, desde seus primeiros passos no ambiente acadêmico até o empreendedorismo.
 
-O projeto explora diferentes áreas do conhecimento envolvidas no desenvolvimento de soluções digitais, integrando programação, engenharia de software, design, animação, produção sonora, game design e desenvolvimento web, sob uma perspectiva multidisciplinar.
+O projeto explora diferentes áreas do conhecimento envolvidas no desenvolvimento de soluções digitais, integrando:<br>
 
-Nascido de uma implementação do clássico Sokoban, o xandexDev evoluiu para um universo próprio, no qual aprender, explorar, superar desafios e desenvolver competências fazem parte da experiência do jogador.
+programação, engenharia de software, design, animação, produção sonora, game design e desenvolvimento web, sob uma perspectiva multidisciplinar.
+
+Quando estava pensando em um código que havia estudado anos atrás de uma jogo chamado Ledix baseado no clássico Sokoban desenvolvido em actionScript 2.0, o xandexDev nasceu e evoluiu, para um universo próprio, no qual aprender, explorar, superar desafios e desenvolver competências fazem parte da experiência do jogador.
 
 ## 🧪 Um jogo que também é campo de treino
 
-O xandexDev não está sendo feito apenas para os outros jogarem. Ele está sendo construído também como o meu próprio ambiente de treino: um lugar permanente para praticar programação, animação, som, arte e level design.
+O xandexDev não está sendo feito apenas para os outros jogarem.<br> 
 
-Quem começa a estudar desenvolvimento de jogos muitas vezes aprende uma técnica e não tem onde aplicá-la. Aqui, cada sistema do jogo foi pensado para que uma habilidade possa ser exercitada nele: o personagem de traço simples deixa a animação em evidência, cada ação tem seu som e os níveis são independentes para receber experimentos. O jogo utilizará tecnologias nativas da Web e poderá ser executado diretamente na maioria dos navegadores modernos, sem necessidade de instalação.
+Ele está sendo construído também como o meu próprio ambiente de treino: 
 
-É essa ideia que quero compartilhar: **construa o seu próprio campo de treino.**
+um lugar permanente e particular para praticar programação, animação, som, arte e level design. Todo esse universo que gosto de estudar.
+
+Quem começa a estudar desenvolvimento de jogos muitas vezes aprende uma técnica e não tem onde aplicá-la. 
+
+Aqui, cada sistema do jogo foi pensado para que uma habilidade possa ser exercitada nele: 
+
+o personagem será limpo com traços simples estilo boneco palito deixa a animação mais em evidência, cada ação terá seu som e os níveis serão independentes para receber experimentos. 
+
+O jogo utilizará tecnologias nativas da Web e poderá ser executado diretamente na maioria dos navegadores modernos, sem necessidade de instalação.
+
+É essa ideia que pretendo compartilhar: **Desenvolvedores construa o seu próprio campo de treino.**
 
 ## 🎯 Propósito educacional
 
